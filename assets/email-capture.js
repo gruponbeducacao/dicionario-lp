@@ -7,7 +7,7 @@
   'use strict';
 
   // Endpoint UNIFICADO (compartilhado com o site principal fluenciacontabil.com.br)
-  // Apps Script roteia por `origem` e também posta no MailerLite server-side.
+  // Apps Script roteia por `origem`; o e-mail sai pelo AWS SES, server-side.
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbx8lWrX5F0IByv0JEJ0iBGPjtLto7f2VxDHIh0uT0gZtvoj8EDVx0NFiriou-Dt0cxh/exec';
   var SUCCESS_URL = 'obrigado.html';
 
